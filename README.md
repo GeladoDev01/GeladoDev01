@@ -17,3 +17,9 @@ Sou professor de tecnologia e apaixonado por programação, educação e desenvo
 ![Tech Senior](https://img.shields.io/badge/Tech_Senior-7B2CBF?style=for-the-badge)
 
 **🚀 Aprender, desenvolver e compartilhar.**
+
+---
+
+## 👾 Minhas contribuições
+
+![Snake animation](https://raw.githubusercontent.com/geladodev01/geladodev01/output/github-snake.svg)
