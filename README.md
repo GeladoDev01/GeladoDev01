@@ -20,6 +20,6 @@ Sou professor de tecnologia e apaixonado por programação, educação e desenvo
 
 ---
 
-## 👾 Minhas contribuições
+## 💜 Snake Animation
 
-![Snake animation](https://raw.githubusercontent.com/geladodev01/geladodev01/output/github-snake.svg)
+![Snake animation](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)
